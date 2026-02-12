@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>初心者OK｜ピックルボール交流会（東京）</title>
+  <meta name="description" content="初心者OKのピックルボール交流会。運動×出会い×学びで、次につながるコミュニティ。東京で少人数開催。ラケット貸出あり。" />
+
+  <!-- 外部CSS -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Sticky Nav -->
+  <div class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <div class="brand" aria-label="サイト名">
+          <div class="logo" aria-hidden="true"></div>
+          <span>Pickleball Meetup</span>
+        </div>
+
+        <div class="nav-links" aria-label="ナビゲーション">
+          <a href="#about">ピックルボールとは</a>
+          <a href="#features">特徴</a>
+          <a href="#flow">流れ</a>
+          <a href="#faq">FAQ</a>
+
+          <!-- 参加申し込み（Googleフォームへ） -->
+          <a
+            class="btn btn-primary apply-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            参加申し込み
+          </a>
+        </div>
+
+        <!-- モバイル用CTA（CSSで表示制御する想定） -->
+        <a
+          class="btn btn-primary apply-link"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="applyBtnMobile"
+          style="display:none;"
+        >
+          参加申し込み
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="kicker">
+            <span class="pill">🏓 初心者OK</span>
+            <span class="pill">🤝 1人参加歓迎</span>
+            <span class="pill">🧠 運動×出会い×学び</span>
+          </div>
+
+          <h1>週末に、ちょっと未来が変わる。<br/>ピックルボール交流会</h1>
+          <p class="subtitle">
+            “ただのスポーツイベント”で終わらせない。<br/>
+            健康・美容・キャリア・ビジネスに関心のある人が、自然につながる少人数コミュニティ。
+          </p>
+
+          <div class="hero-actions">
+            <!-- 今すぐ参加する（Googleフォームへ） -->
+            <a
+              class="btn btn-primary apply-link"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              今すぐ参加する
+            </a>
+
+            <a class="btn btn-ghost" href="#features">どんなイベント？</a>
+            <span class="pill" id="countdownPill">⏳ 次回まで：計算中…</span>
+          </div>
+
+          <div class="hero-meta" role="list" aria-label="開催情報">
+            <div class="meta" role="listitem">
+              <div class="label">次回開催日</div>
+              <div class="value" id="eventDateText">2026/03/22（日）</div>
+            </div>
+            <div class="meta" role="listitem">
+              <div class="label">場所</div>
+              <div class="value" id="eventPlaceText">新橋駅徒歩5分</div>
+            </div>
+            <div class="meta" role="listitem">
+              <div class="label">参加費（目安）</div>
+              <div class="value" id="eventPriceText">2,000円（シューズ,ラケット貸出あり）</div>
+            </div>
+            <div class="meta" role="listitem">
+              <div class="label">所要時間</div>
+              <div class="value">約2時間</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="side-card">
+            <h3>こんな人におすすめ</h3>
+            <ul class="checklist">
+              <li>運動不足を解消したい</li>
+              <li>健康的になりたい</li>
+              <li>仕事以外のつながりが欲しい</li>
+              <li>キャリアや将来にモヤモヤがある</li>
+              <li>前向きな人と出会いたい</li>
+            </ul>
+          </div>
+
+          <div class="side-card">
+            <h3>参加のハードル低め</h3>
+            <ul class="checklist">
+              <li>初心者向けルール説明あり</li>
+              <li>少人数制で安心</li>
+              <li>動きやすい服装でOK</li>
+            </ul>
+
+            <div style="margin-top:12px;">
+              <!-- サイドCTA（Googleフォームへ） -->
+              <a
+                class="btn apply-link"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                フォームで申し込み
+              </a>
+            </div>
+
+            <div class="small">※申し込みはGoogleフォームで受け付けています</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>ピックルボールとは？</h2>
+          <p class="section-desc">テニス×卓球×バドミントンのいいとこ取り。初心者でもすぐ楽しめます。</p>
+        </div>
+        <span class="pill">📈 海外で急成長</span>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="badge"><strong>10分</strong>でラリーができる</div>
+          <h3>すぐ楽しい</h3>
+          <p>ルールがシンプルで、未経験でもスタートしやすいスポーツです。</p>
+        </div>
+        <div class="card">
+          <div class="badge"><strong>ちょうどいい</strong>運動量</div>
+          <h3>続けやすい</h3>
+          <p>激しすぎないのに、しっかり汗をかけます。週末のリフレッシュに◎</p>
+        </div>
+        <div class="card">
+          <div class="badge"><strong>交流</strong>が自然に生まれる</div>
+          <h3>つながりやすい</h3>
+          <p>ローテーション形式で試合するので、初対面でも話しやすい雰囲気です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>このイベントの特徴</h2>
+          <p class="section-desc">「楽しかった」で終わらせず、次の一歩につながる設計。</p>
+        </div>
+
+        <!-- 参加申し込み（Googleフォームへ） -->
+        <a
+          class="btn btn-primary apply-link"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          参加申し込み
+        </a>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="badge">🙌 <strong>初心者歓迎</strong></div>
+          <h3>ルール説明から丁寧に</h3>
+          <p>最初にデモ→練習→ゲーム形式の流れ。初参加でも安心です。</p>
+        </div>
+        <div class="card">
+          <div class="badge">👥 <strong>少人数制</strong></div>
+          <h3>ちゃんと会話できる</h3>
+          <p>大人数よりも、質の高い交流にフォーカス。1人参加が多いです。</p>
+        </div>
+        <div class="card">
+          <div class="badge">🌿 <strong>次につながる</strong></div>
+          <h3>テーマ別イベントへ</h3>
+          <p>健康・美容・キャリア・ビジネスなど、関心でつながる場を用意します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="voice">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>参加者の声（例）</h2>
+          <p class="section-desc">※サンプルです。実績が増えたら差し替え推奨。</p>
+        </div>
+        <span class="pill">⭐️ 体験の質重視</span>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 class="quote">久しぶりに本気で笑いました</h3>
+          <p>運動が苦手でも楽しめるし、雰囲気が良くて安心でした。</p>
+        </div>
+        <div class="card">
+          <h3 class="quote">価値観の合う人に出会えた</h3>
+          <p>スポーツだけじゃなく、自然に会話が広がるのが良かったです。</p>
+        </div>
+        <div class="card">
+          <h3 class="quote">健康意識が上がった</h3>
+          <p>週末に運動する習慣ができて、次のイベントも参加したいです。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>当日の流れ</h2>
+          <p class="section-desc">所要：約2時間（初心者向けの進行です）</p>
+        </div>
+        <span class="pill">🕒 2 hours</span>
+      </div>
+
+      <div class="timeline" aria-label="当日の流れ">
+        <div class="step">
+          <div class="dot">1</div>
+          <div>
+            <p class="title">受付</p>
+            <p class="txt">到着後、簡単な案内。初参加の方はここで不安を解消します。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot">2</div>
+          <div>
+            <p class="title">ルール説明</p>
+            <p class="txt">デモを交えて短時間で理解できるように進めます。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot">3</div>
+          <div>
+            <p class="title">ウォームアップ</p>
+            <p class="txt">軽く体を動かし、ラリー練習をします。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot">4</div>
+          <div>
+            <p class="title">ゲーム形式（ローテーション）</p>
+            <p class="txt">ペアを変えながら実戦。自然に交流が生まれます。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot">5</div>
+          <div>
+            <p class="title">交流タイム</p>
+            <p class="txt">希望者で会話・次回案内。テーマ別イベントの告知もここで。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price / Perks -->
+  <section id="price">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>参加費・特典</h2>
+          <p class="section-desc">まずは気軽に。続けるほどコミュニティが育ちます。</p>
+        </div>
+
+        <!-- 参加する（Googleフォームへ） -->
+        <a
+          class="btn btn-primary apply-link"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          参加する
+        </a>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="badge">💰 <strong>参加費（目安）</strong></div>
+          <h3 style="margin:0 0 10px;"><span id="priceFirst">2,000円</span></h3>
+          <p>※シューズ・ラケット貸出あり／動きやすい服装でOK</p>
+          <div class="small">※実際の料金・場所・日程は運営情報に合わせて変更してください</div>
+        </div>
+        <div class="card">
+          <div class="badge">🎁 <strong>参加者限定特典</strong></div>
+          <h3 style="margin:0 0 10px;">次につながる案内</h3>
+          <p>
+            ・健康/美容ミニセミナー<br/>
+            ・キャリア相談会<br/>
+            ・限定コミュニティ招待<br/>
+          </p>
+          <div class="small">※本番では導線（LINE/Discord/フォーム）に合わせて具体化推奨</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>なぜこのコミュニティをやるのか</h2>
+          <p class="section-desc">スポーツを入口に、前向きな人が自然につながる場を作ります。</p>
+        </div>
+        <span class="pill">🌱 Community First</span>
+      </div>
+
+      <div class="card">
+        <p style="margin:0; color:var(--text); font-weight:800;">
+          仕事と家の往復だけの毎日。<br/>
+          本当は「もっと成長したい」「健康でいたい」「新しい挑戦をしたい」。
+        </p>
+        <p style="margin:10px 0 0; color:var(--muted);">
+          そんな人が集まって、気軽に運動しながら会話し、次の一歩につながる。<br/>
+          そのための“ちょうどいい場所”として、ピックルボール交流会を開催しています。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>よくある質問</h2>
+          <p class="section-desc">不安は事前に解消してから、気軽に来てください。</p>
+        </div>
+
+        <!-- 質問してから申し込む（Googleフォームへ） -->
+        <a
+          class="btn apply-link"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          質問してから申し込む
+        </a>
+      </div>
+
+      <details>
+        <summary>
+          1人参加でも大丈夫？
+          <span class="chev">▾</span>
+        </summary>
+        <p>ほとんどが1人参加です。ローテーション形式なので自然に会話が生まれます。</p>
+      </details>
+
+      <details>
+        <summary>
+          未経験でも本当にできますか？
+          <span class="chev">▾</span>
+        </summary>
+        <p>できます。最初にルール説明と練習を行うので、10分でラリーできる人が多いです。</p>
+      </details>
+
+      <details>
+        <summary>
+          年齢層は？
+          <span class="chev">▾</span>
+        </summary>
+        <p>20代〜40代中心（想定）です。運動目的・交流目的どちらでも歓迎です。</p>
+      </details>
+
+      <details>
+        <summary>
+          持ち物は？
+          <span class="chev">▾</span>
+        </summary>
+        <p>動きやすい服装と飲み物。ラケットは貸出があります（施設によって変動）。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA strip -->
+  <section>
+    <div class="container">
+      <div class="cta-strip">
+        <div>
+          <h3>週末の2時間で、つながりと習慣が変わるかも。</h3>
+          <p>まずは気軽に参加してみてください。</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a
+            class="btn btn-primary apply-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdzkEes3nz7Nqbn6hPAcN4JjZhI2B_vaW-gRjo6XoVM089rjw/viewform?usp=dialog"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            参加申し込み
+          </a>
+          <a class="btn" href="#about">内容を見る</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="font-weight:900; color:var(--text);">Pickleball Meetup</div>
+          <div>© <span id="year"></span> All rights reserved.</div>
+        </div>
+        <div>
+          <div>連絡先：<span id="contactText">（ここにメール/LINE/Instagram）</span></div>
+          <div style="margin-top:4px;">運営：<span id="orgText">（任意）</span></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 外部JS -->
+  <script src="./app.js"></script>
+</body>
+</html>
